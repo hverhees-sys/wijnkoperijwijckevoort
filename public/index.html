@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="only light">
+<title>Wijnkoperij Wijckevoort | Klassieke wijn van buiten de gebaande paden</title>
+<meta name="description" content="Klassieke wijn van kleine boeren uit de Oude Wereld en Zuid-Afrika, die vooral biodynamisch werken. Per doos van zes, voor restaurants en winkels.">
+<link rel="canonical" href="https://wijnkoperijwijckevoort.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:url" content="https://wijnkoperijwijckevoort.com/">
+<meta property="og:title" content="Wijnkoperij Wijckevoort">
+<meta property="og:description" content="Klassieke wijn van buiten de gebaande paden, voor restaurants en winkels.">
+<meta property="og:image" content="https://wijnkoperijwijckevoort.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#CDBFA4">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/eb-garamond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body id="top">
+
+<header class="held">
+  <img src="/img/zon.jpg" width="2000" height="1200" fetchpriority="high" alt="Fles witte wijn en twee glazen op linnen in warm zonlicht, met bladschaduw op de muur">
+  <div class="kop">
+    <nav id="menu" aria-label="Hoofdmenu">
+      <a href="#wijnen">Wijnen</a>
+      <a href="#menukaart">Menukaart</a>
+      <a href="#verhaal">Verhaal</a>
+      <a class="alleen-telefoon" data-mail="klant" href="mailto:hallo@wijnkoperijwijckevoort.com">Klant worden</a>
+    </nav>
+    <a class="merk" href="#top"><img src="/img/logo-regel.svg" width="1000" height="61" alt="Wijnkoperij Wijckevoort"></a>
+    <a class="knop" data-mail="klant" href="mailto:hallo@wijnkoperijwijckevoort.com">Klant worden</a>
+    <button class="menuknop" id="menuknop" type="button" aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg width="24" height="14" viewBox="0 0 24 14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 1h24M0 13h24"/></svg></button>
+  </div>
+  <div class="held-tekst">
+    <h1>Klassieke wijn van buiten de gebaande paden</h1>
+    <p class="groot">Van kleine boeren uit de Oude Wereld en <span class="heel">Zuid-Afrika</span>, die vooral biodynamisch werken. Gekozen door vrienden.</p>
+    <div class="knoppen"><a class="knop" href="#wijnen">Bekijk de wijnen</a> <a class="tekstknop" data-mail="klant" href="mailto:hallo@wijnkoperijwijckevoort.com">Klant worden</a></div>
+  </div>
+</header>
+
+<main>
+<section class="vak">
+  <h2 class="midden">Van aperitief tot na tafel</h2>
+  <div class="momenten">
+    <article><img src="/img/aperitief.jpg" width="900" height="1200" loading="lazy" alt="Glas witte wijn in zonlicht"><h3>Aperitief</h3><p>Riesling en Chenin blanc. Fris, koel en zo ingeschonken.</p></article>
+    <article><img src="/img/aan-tafel.jpg" width="900" height="1200" loading="lazy" alt="Fles Cinsault en een glas in avondlicht"><h3>Aan tafel</h3><p>Cinsault, Rebula en Saperavi. Van tonijn tot hert.</p></article>
+    <article><img src="/img/na-tafel.jpg" width="900" height="1200" loading="lazy" alt="Fles Savagnin en een glas in het donker, met een maan"><h3>Na tafel</h3><p>Savagnin uit de Jura. Met oude Comté, voor wie blijft zitten.</p></article>
+  </div>
+</section>
+
+<!-- De schenkkaart en de wijnen worden gevuld vanuit wijnen.js -->
+<section id="schenkkaart" class="vak schenk">
+  <div class="kaart">
+    <img id="kaart-foto" src="/img/savagnin.jpg" width="760" height="950" alt="Fles Savagnin uit Jura">
+    <div>
+      <h2>Zo schenk je hem</h2>
+      <div class="namen" id="namen" role="group" aria-label="Kies een wijn"></div>
+      <ol class="stappen" aria-live="polite">
+        <li><span><b id="kaart-graden">13 graden</b>Zo koel hoort hij op tafel te komen.</span></li>
+        <li><span><b id="kaart-open">Een uur eerder openen</b><span id="kaart-open-uitleg">Zo krijgt hij lucht en gaat hij geuren.</span></span></li>
+        <li><span><b id="kaart-glas">Een groot, rond glas</b>Schenk het glas voor een derde vol.</span></li>
+      </ol>
+      <p class="erbij"><strong>Lekker bij</strong> <span id="kaart-erbij">Oude Comté, gevogelte in room</span></p>
+    </div>
+  </div>
+</section>
+
+<section id="wijnen" class="vak" style="padding-top:0">
+  <h2 class="midden">De wijnen</h2>
+  <p class="midden groot" style="margin-top:16px">Dit zijn voorbeelden. Straks bestel je ze hier per doos van zes.</p>
+  <div class="wijnen" id="wijnlijst"></div>
+</section>
+
+<section id="menukaart" class="menukaart">
+  <div class="vak">
+    <img src="/img/koe.svg" width="93" height="104" alt="">
+    <h2>Jij de kaart, wij de wijn</h2>
+    <p class="groot">Stuur je menukaart. Per gerecht krijg je een klassieke keuze en een die je gasten nog niet kennen.</p>
+    <a class="knop" data-mail="menukaart" href="mailto:hallo@wijnkoperijwijckevoort.com">Mail je menukaart</a>
+    <dl class="gerechten">
+      <div><dt>Noordzeekrab</dt><dd>Riesling, of Chenin blanc</dd></div>
+      <div><dt>Knolselderij</dt><dd>Savagnin, of Rebula</dd></div>
+      <div><dt>Tonijn en biet</dt><dd>Cinsault, of Rebula</dd></div>
+      <div><dt>Hert</dt><dd>Cinsault, of Saperavi</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="verhaal" class="voort">
+  <img src="/img/voort.jpg" width="2000" height="1150" loading="lazy" alt="Acht flessen wijn steken in een rij een ondiep water over, vroeg in de ochtend met de maan nog op">
+  <h2><span class="heel">Wie de voort kent,</span> steekt over</h2>
+  <div class="vak voort-tekst">
+    <p>Een voort is een ondiepe plek in het water. Zo’n plek is de Wijckevoort. Later stond er een koeienboerderij, en hier is de wijnkoperij geboren, uit vriendschap en passie voor wijn.</p>
+    <p>Daarom staat er een koe op de doos. Haar hoorns vormen een maansikkel, haar bles is een fles. Wat we als vrienden allemaal goed vinden, gaat erin.</p>
+  </div>
+</section>
+
+<section class="vak" style="padding-top:0">
+  <div class="duo">
+    <img src="/img/doos.jpg" width="1440" height="1000" loading="lazy" alt="Lichte wijndoos met het teken in goud, naast een fles">
+    <div>
+      <h2>Zes flessen per doos, zoveel dozen als je wilt</h2>
+      <p class="groot">Combineer verschillende dozen. We leveren aan restaurants en winkels, dus je hebt een <span class="heel">KvK-nummer</span> nodig.</p>
+      <a class="knop" data-mail="klant" href="mailto:hallo@wijnkoperijwijckevoort.com">Klant worden</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="voet">
+  <div class="vak">
+    <img class="logo" src="/img/logo-staand.svg" width="540" height="448" loading="lazy" alt="Wijnkoperij Wijckevoort">
+    <div><span><a href="mailto:hallo@wijnkoperijwijckevoort.com">hallo@wijnkoperijwijckevoort.com</a></span><span><a href="/privacy">Privacy</a></span><span>Alleen voor bedrijven. Geen verkoop onder de 18 jaar.</span></div>
+  </div>
+</footer>
+
+<div class="melding" id="melding" role="status" hidden>
+  <p>Er opent een mail aan <strong>hallo@wijnkoperijwijckevoort.com</strong>. Gebeurt er niets? Mail ons dan zelf.</p>
+  <button type="button" id="kopieer">Kopieer het adres</button><button type="button" id="sluit">Sluiten</button>
+</div>
+
+<script src="/wijnen.js"></script>
+<script src="/site.js"></script>
+</body>
+</html>
