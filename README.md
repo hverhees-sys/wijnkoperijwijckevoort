@@ -35,5 +35,6 @@ De website van Wijnkoperij Wijckevoort. Alles in de map `public` komt live op ht
 ## Goed om te weten
 
 - De site laadt niets van buiten: geen externe lettertypen, geen trackers, geen cookies. `public/_headers` staat dat ook niet toe.
-- De foto's zijn met de computer gemaakt. De etiketten bestaan niet echt.
+- De foto's van flessen, glazen en dozen zijn met de computer gemaakt. De etiketten bestaan niet echt.
 - De lettertypen zijn EB Garamond en Instrument Sans (SIL Open Font License, zie `public/fonts/OFL.txt`).
+- **De brede foto uit Piemonte** (`public/img/piemonte.jpg`) komt van Pexels: https://www.pexels.com/photo/rural-fields-on-hills-at-sunset-19061950/. Vrij te gebruiken en te bewerken, zonder naam erbij. De kleuren zijn aangepast aan de site.

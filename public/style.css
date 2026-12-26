@@ -84,6 +84,9 @@ h2{font-size:clamp(42px,4.6vw,68px);line-height:1;letter-spacing:-.015em}
 .wijn h3{margin-top:20px;font-size:clamp(25px,2.4vw,34px);line-height:1.1}
 .wijn:hover h3{text-decoration:underline;text-decoration-thickness:1px}
 
+/* Brede foto uit Piemonte */
+.breed{display:block;width:100%;height:clamp(240px,30vw,600px);object-fit:cover;object-position:72% 50%}
+
 /* Menukaart */
 .menukaart{background:var(--maanlicht)}
 .menukaart .vak{display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center}
