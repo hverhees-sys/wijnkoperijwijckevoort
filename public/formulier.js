@@ -36,8 +36,8 @@ function viaMail(data) {
   const v = (n) => String(data.get(n) || '').trim();
   const regels = consult
     ? ['Hallo,', '', 'Ik wil graag een wijnconsult bij mijn menukaart.', '', 'Zaak: ' + v('zaak'), 'E-mail: ' + v('mail'), 'Link naar de menukaart: ' + v('link'), 'Let op: ' + v('wens')]
-    : ['Hallo,', '', 'Ik wil graag een account aanmaken.', '', 'Soort zaak: ' + (v('soort') === 'winkel' ? 'Winkel' : 'Restaurant of café'), 'Zaak: ' + v('zaak'), 'KvK-nummer: ' + v('kvk'), 'Naam: ' + v('naam'), 'E-mail: ' + v('mail'), 'Mail over nieuwe wijnen: ' + (data.get('nieuws') ? 'ja' : 'nee')];
-  const href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent((consult ? 'Wijnconsult voor ' : 'Account voor ') + v('zaak')) + '&body=' + encodeURIComponent(regels.join('\r\n'));
+    : ['Hallo,', '', 'Ik wil graag klant worden.', '', 'Soort zaak: ' + (v('soort') === 'winkel' ? 'Winkel' : 'Restaurant of café'), 'Zaak: ' + v('zaak'), 'KvK-nummer: ' + v('kvk'), 'Naam: ' + v('naam'), 'E-mail: ' + v('mail'), 'Mail over nieuwe wijnen: ' + (data.get('nieuws') ? 'ja' : 'nee')];
+  const href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent((consult ? 'Wijnconsult voor ' : 'Klant worden: ') + v('zaak')) + '&body=' + encodeURIComponent(regels.join('\r\n'));
   maakBlad('Nog één stap', 'Er staat een mail voor je klaar, met alles wat je hebt ingevuld. ' + (consult && data.get('kaart') && data.get('kaart').size ? 'Voeg je menukaart toe en verstuur hem.' : 'Je hoeft hem alleen nog te versturen.'), link('Open de mail', href, 'knop'), ['Opent er niets? Mail ons op ', link(MAIL, 'mailto:' + MAIL), '.']);
 }
 
