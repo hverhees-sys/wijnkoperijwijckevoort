@@ -1,5 +1,5 @@
 // Instellingen voor Cloudflare Workers.
-// De website staat in de map public; src/index.js regelt de doorverwijzingen.
+// De website staat in de map public; src/index.js regelt de doorverwijzingen en de formulieren.
 // "name" moet gelijk zijn aan de naam van de Worker in Cloudflare, anders mislukt het publiceren.
 {
   "name": "wijnkoperijwijckevoort",
@@ -13,5 +13,7 @@
     // De Worker kijkt eerst mee, zodat hij de andere domeinen kan doorverwijzen
     "run_worker_first": true
   },
+  // Mail van de formulieren. Kan alleen naar adressen die in Cloudflare bij Email Routing zijn bevestigd.
+  "send_email": [{ "name": "EMAIL" }],
   "observability": { "enabled": true }
 }

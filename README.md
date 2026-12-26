@@ -4,9 +4,10 @@ De website van Wijnkoperij Wijckevoort. Alles in de map `public` komt live op ht
 
 ## Zo werkt het
 
-- De site is één pagina: `public/index.html`. Daarnaast zijn er `privacy.html` en `404.html`. De opmaak staat voor alle pagina's in `public/style.css`.
+- De homepage is `public/index.html`. Daarnaast zijn er `account.html`, `wijnadvies.html`, `privacy.html` en `404.html`. De opmaak staat voor alle pagina's in `public/style.css`.
 - De site draait bij Cloudflare als Worker `wijnkoperijwijckevoort`. Er is geen build-stap: de map `public` wordt geplaatst zoals hij is.
 - `src/index.js` kijkt bij elk bezoek eerst mee en stuurt www, andere domeinen en onbeveiligde bezoeken (http) door naar https://wijnkoperijwijckevoort.com.
+- De formulieren op `/account` en `/wijnadvies` gaan via `public/formulier.js` naar `src/index.js`, dat ze doormailt. Het adres staat niet in deze repository, maar in Cloudflare bij de Worker: Settings, Variables and Secrets, een Secret met de naam `MAIL_NAAR`. Dat adres moet bij Email Routing bevestigd zijn. Staat het er niet, dan krijgt de bezoeker een ingevulde mail die hij zelf verstuurt.
 - `wrangler.jsonc` vertelt Cloudflare welke map de site is. De naam in dat bestand moet gelijk blijven aan de naam van de Worker.
 - Zodra deze repository in Cloudflare aan de Worker is gekoppeld (Settings, Builds), komt elke wijziging op de branch `main` vanzelf live.
 
@@ -20,9 +21,9 @@ De website van Wijnkoperij Wijckevoort. Alles in de map `public` komt live op ht
 
 ## Nog tijdelijk
 
-- **De wijnen zijn voorbeelden.** Onder de kop "De wijnen" staat dat ook. Haal die zin weg zodra het echte assortiment erin staat.
+- **De wijnen zijn favorieten, nog geen assortiment.** Onder de kop "De wijnen" staat dat bestellen later komt. Pas die zin aan zodra de webshop er is.
 - **Google laat de site nog niet zien.** Dat komt door de regel `X-Robots-Tag: noindex` in `public/_headers`. Haal die regel weg zodra de echte wijnen erop staan.
-- **Klant worden** en **Mail je menukaart** openen een mail aan hallo@wijnkoperijwijckevoort.com, met regels om in te vullen. De teksten staan in `public/site.js`.
+- **Een account aanmaken** stuurt een aanvraag per mail. Er wordt nog geen echt account gemaakt.
 - Inloggen, bestellen, partijen en de menukaart-tool zijn ontworpen op het Claude-canvas "Wijnkoperij Wijckevoort", pagina "Website". Ze zijn nog niet gebouwd.
 
 ## Domein en e-mail
