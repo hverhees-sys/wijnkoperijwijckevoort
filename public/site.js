@@ -10,6 +10,7 @@ function toon(wijn) {
   $('kaart-open').textContent = wijn.open;
   $('kaart-open-uitleg').textContent = wijn.uitleg || (wijn.open === 'Meteen schenken' ? 'Deze hoeft niet te luchten.' : 'Zo krijgt hij lucht en gaat hij geuren.');
   $('kaart-glas').textContent = wijn.glas;
+  $('kaart-glas-uitleg').textContent = wijn.schenk || 'Schenk het glas voor een derde vol.';
   $('kaart-erbij').textContent = wijn.erbij;
   [...$('namen').children].forEach((k) => k.setAttribute('aria-pressed', String(k.textContent === wijn.naam)));
 }
