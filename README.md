@@ -4,10 +4,10 @@ De website van Wijnkoperij Wijckevoort. Alles in de map `public` komt live op ht
 
 ## Zo werkt het
 
-- De homepage is `public/index.html`. Daarnaast zijn er `account.html`, `wijnadvies.html`, `privacy.html` en `404.html`. De opmaak staat voor alle pagina's in `public/style.css`.
+- De homepage is `public/index.html`. Daarnaast zijn er `account.html`, `wijnconsult.html`, `privacy.html` en `404.html`. De opmaak staat voor alle pagina's in `public/style.css`.
 - De site draait bij Cloudflare als Worker `wijnkoperijwijckevoort`. Er is geen build-stap: de map `public` wordt geplaatst zoals hij is.
 - `src/index.js` kijkt bij elk bezoek eerst mee en stuurt www, andere domeinen en onbeveiligde bezoeken (http) door naar https://wijnkoperijwijckevoort.com.
-- De formulieren op `/account` en `/wijnadvies` gaan via `public/formulier.js` naar `src/index.js`, dat ze doormailt. Het adres staat niet in deze repository, maar in Cloudflare bij de Worker: Settings, Variables and Secrets, een Secret met de naam `MAIL_NAAR`. Dat adres moet bij Email Routing bevestigd zijn. Staat het er niet, dan krijgt de bezoeker een ingevulde mail die hij zelf verstuurt.
+- De formulieren op `/account` en `/wijnconsult` gaan via `public/formulier.js` naar `src/index.js`, dat ze doormailt. Het adres staat niet in deze repository, maar in Cloudflare bij de Worker: Settings, Variables and Secrets, een Secret met de naam `MAIL_NAAR`. Dat adres moet bij Email Routing bevestigd zijn. Staat het er niet, dan krijgt de bezoeker een ingevulde mail die hij zelf verstuurt.
 - `wrangler.jsonc` vertelt Cloudflare welke map de site is. De naam in dat bestand moet gelijk blijven aan de naam van de Worker.
 - Zodra deze repository in Cloudflare aan de Worker is gekoppeld (Settings, Builds), komt elke wijziging op de branch `main` vanzelf live.
 

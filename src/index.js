@@ -5,7 +5,7 @@
  * 1. Stuurt bezoekers van de www-variant en andere gekoppelde domeinen (zoals
  *    straks de .nl) door naar het hoofddomein, met het pad erbij. Bezoekers
  *    zonder beveiligde verbinding (http) gaan daar ook heen.
- * 2. Mailt de formulieren van /account en /wijnadvies door. Het adres staat
+ * 2. Mailt de formulieren van /account en /wijnconsult door. Het adres staat
  *    niet in de code, maar in Cloudflare als geheim met de naam MAIL_NAAR.
  *    Er wordt niets bewaard.
  * 3. Laat al het andere over aan de bestanden in de map public.
@@ -44,7 +44,7 @@ async function formulier(request, env, soort) {
     const kaart = velden.get('kaart'), link = regel('link', 500), wens = velden.get('wens');
     const heeftKaart = kaart && typeof kaart !== 'string' && kaart.size > 0;
     if (!heeftKaart && !link) return antwoord(400, 'geen-kaart');
-    onderwerp = 'Wijnadvies gevraagd: ' + zaak;
+    onderwerp = 'Wijnconsult gevraagd: ' + zaak;
     regels = ['Zaak: ' + zaak, 'E-mail: ' + mail, 'Menukaart: ' + (heeftKaart ? 'zit bij deze mail' : 'geen bestand'), 'Link: ' + (link || 'geen'), '', 'Waar we op moeten letten:', (typeof wens === 'string' && wens.trim().slice(0, 3000)) || 'niets ingevuld'];
     if (heeftKaart) {
       const eind = kaart.name.split('.').pop().toLowerCase();
@@ -76,7 +76,9 @@ export default {
     }
 
     if (url.pathname === '/api/account') return formulier(request, env, 'account');
-    if (url.pathname === '/api/wijnadvies') return formulier(request, env, 'wijnadvies');
+    if (url.pathname === '/api/wijnconsult') return formulier(request, env, 'wijnconsult');
+    // De pagina heette eerst /wijnadvies
+    if (url.pathname === '/wijnadvies') return Response.redirect(url.origin + '/wijnconsult', 301);
 
     return env.ASSETS.fetch(request);
   },
