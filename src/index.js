@@ -39,7 +39,7 @@ async function formulier(request, env, soort) {
     const kvk = regel('kvk').replace(/\D/g, ''), naam = regel('naam');
     if (kvk.length !== 8 || !naam) return antwoord(400, 'onvolledig');
     onderwerp = 'Wil klant worden: ' + zaak;
-    regels = ['Soort zaak: ' + (regel('soort') === 'winkel' ? 'Winkel' : 'Restaurant of café'), 'Zaak: ' + zaak, 'KvK-nummer: ' + kvk, 'Naam: ' + naam, 'E-mail: ' + mail, 'Mail over nieuwe wijnen: ' + (velden.get('nieuws') ? 'ja' : 'nee')];
+    regels = ['Soort zaak: ' + (regel('soort') === 'winkel' ? 'Speciaalzaak' : 'Horeca'), 'Zaak: ' + zaak, 'KvK-nummer: ' + kvk, 'Naam: ' + naam, 'E-mail: ' + mail, 'Mail over nieuwe wijnen: ' + (velden.get('nieuws') ? 'ja' : 'nee')];
   } else {
     const kaart = velden.get('kaart'), link = regel('link', 500), wens = velden.get('wens');
     const heeftKaart = kaart && typeof kaart !== 'string' && kaart.size > 0;

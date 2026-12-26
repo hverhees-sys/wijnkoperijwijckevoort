@@ -23,7 +23,7 @@ De website van Wijnkoperij Wijckevoort. Alles in de map `public` komt live op ht
 
 - **De wijnen zijn favorieten, nog geen assortiment.** Onder de kop "De wijnen" staat dat bestellen later komt. Pas die zin aan zodra de webshop er is.
 - **Google laat de site nog niet zien.** Dat komt door de regel `X-Robots-Tag: noindex` in `public/_headers`. Haal die regel weg zodra de echte wijnen erop staan.
-- **Word klant** stuurt een aanvraag per mail. Er wordt nog geen echt account gemaakt.
+- **Word klant** stuurt een aanvraag per mail. Er wordt nog geen echt account gemaakt. De pagina noemt het Wijckevoort Wijnportaal: dat moet nog gebouwd worden.
 - Inloggen, bestellen, partijen en de menukaart-tool zijn ontworpen op het Claude-canvas "Wijnkoperij Wijckevoort", pagina "Website". Ze zijn nog niet gebouwd.
 
 ## Domein en e-mail
